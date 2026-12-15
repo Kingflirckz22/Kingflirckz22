@@ -76,7 +76,7 @@ I'm building in public by documenting my cybersecurity learning journey through 
 
 ## 📂 Featured Projects
 
-- **Penetration Testing Journey (https://github.com/Kigflirckz22/Penetration-testing)** —  Upcoming portfolio of practical security labs, vulnerability reports, and remediation strategies.
+- **[Penetration Testing Journey(https://github.com/Kigflirckz22/Penetration-testing)]** —  Upcoming portfolio of practical security labs, vulnerability reports, and remediation strategies.
 - **[AWS Cost Optimizer](https://github.com/Kingflirckz22/Aws-cost-optimizer)** — Cloud resource analysis and optimization.
 - **[CloudWise Optimizer](https://github.com/Kingflirckz22/CloudWise-Optimizer)** — Cloud optimization project.
 
