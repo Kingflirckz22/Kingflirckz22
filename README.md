@@ -84,8 +84,9 @@ I'm building in public by documenting my cybersecurity learning journey through 
 
 ## 🏆 Certifications & Achievements
 
-- ✅ AWS Certified Cloud Practitioner
-- 📚 Penetration Testing — In Progress
+- ✅ Cybersecurity and Data protection
+- ✅ Introduction to Agents
+- ✅ Introduction to CIP
 
 ---
 
