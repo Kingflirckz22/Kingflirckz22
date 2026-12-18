@@ -81,6 +81,12 @@ I'm building in public by documenting my cybersecurity learning journey through 
 - **[CloudWise Optimizer](https://github.com/Kingflirckz22/CloudWise-Optimizer)** — Cloud optimization project.
 
 ---
+## Completed Labs
+
+| Date | Platform | Lab | Focus | Status | Documentation |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | TryHackMe | Blue | SMB security, MS17-010, session management, and credential security | Completed | [Read case study](TryHackMe/Blue/README.md) |
+---
 
 ## 🏆 Certifications & Achievements
 
