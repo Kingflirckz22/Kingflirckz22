@@ -86,6 +86,7 @@ I'm building in public by documenting my cybersecurity learning journey through 
 | Date | Platform | Lab | Focus | Status | Documentation |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-17 | TryHackMe | Blue | SMB security, MS17-010, session management, and credential security | Completed | [Read case study](https://github.com/Kingflirckz22/Penetration-testing/tree/main/TryHackMe/Blue) |
+| 2026-12-21 | PortSwigger | SQLi Lab 001 — Hidden product data | Completed | [Read write-up](PortSwigger/SQL-Injection/Lab-001/README.md) |
 ---
 
 ## 🏆 Certifications & Achievements
